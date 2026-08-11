@@ -1,0 +1,46 @@
+#separator:Tab
+#html:true
+AWS AppSync	Service designed for mobile applications requiring user and data synchronization across devices (iOS, Android, JS). Uses GraphQL to sync select data records automatically.
+Amazon AppFlow	Hosted integration service for securely exchanging data records (e.g., events) with external SaaS applications like Salesforce and ServiceNow.
+Amazon Athena	Serverless query service that analyzes Amazon S3 data using standard SQL across formats like CSV, JSON, ORC, Avro, and Parquet with parallel query execution.
+AWS Audit Manager	Service with prebuilt frameworks that map AWS resources to industry compliance standards such as CIS AWS Foundations Benchmark, GDPR, and PCI DSS.
+Amazon Comprehend	Natural language processing (NLP) service using machine learning to uncover meaning and insights from unstructured text.
+Amazon Cognito	Adds mobile/web user sign-up, sign-in, and access controls using a hosted identity store supporting social media and enterprise identity federation.
+Amazon Detective	Analyzes and identifies root causes of potential security issues by ingesting log data (CloudTrail, VPC Flow Logs, GuardDuty) using ML, statistical analysis, and graph theory.
+AWS Device Farm	Application testing service that runs concurrent tests on desktop browsers and real physical mobile devices (Apple, Google, Android) hosted by AWS.
+AWS Data Exchange	Facilitates secure exchange of third-party data files/tables (weather, healthcare, geospatial) directly into Amazon S3 via API.
+AWS Data Pipeline	Service that processes and moves data between AWS compute/storage services and on-premises sources, transferring output into S3, RDS, DynamoDB, or EMR.
+Amazon EMR	Managed big data platform for petabyte-scale data processing, interactive analysis, and machine learning using tools like Apache Spark, Apache Hive, and Presto.
+Amazon Forecast	Machine learning service providing time-series forecasting for retail, manufacturing, logistics, travel demand, and web traffic.
+Amazon Fraud Detector	Fully managed service designed to detect online payment fraud, fake account creations, and other fraudulent activities using ML models.
+AWS Glue	Fully managed extract, transform, and load (ETL) service that discovers and prepares data in S3 and Redshift for analytics and ML.
+AWS Glue Data Catalog	Component of AWS Glue that stores structural and operational metadata, including table definitions, physical locations, and business relevance.
+AWS Glue Crawlers	Automated scanners within AWS Glue that inspect data stores to populate the Glue Data Catalog with schema definitions and statistics.
+AWS Glue Studio	Visual interface for creating ETL jobs to extract, transform, and load structured or semi-structured data.
+AWS Glue Schema Registry	Tool to validate and control streaming data using registered Apache Avro and JSON schemas.
+AWS Glue DataBrew	Visual data preparation tool allowing data analysts to clean and normalize data without writing code.
+Amazon Kendra	Enterprise search service powered by machine learning to search unstructured data across Amazon S3 and Amazon RDS.
+Amazon Kinesis	Real-time streaming data service used to connect, process, and analyze incoming video, audio, application logs, clickstreams, and IoT telemetry.
+Amazon Kinesis Video Streams	Streams video securely from connected camera devices (phones, drones, dash cams) to AWS for real-time or batch analytics and storage.
+Amazon Kinesis Data Firehose	Captures, transforms, and continuously delivers streaming data into destinations like S3, Redshift, OpenSearch, Splunk, Datadog, or custom HTTP endpoints.
+Amazon Kinesis Data Streams	Ingests gigabytes of streaming data per second from thousands of sources for processing by custom applications running on EC2, DynamoDB, EMR, or S3.
+Amazon Lex	Service for building conversational speech and text chatbot interfaces powered by Alexa, integrating with platforms like Facebook Messenger, Slack, and Twilio.
+Amazon Managed Streaming for Apache Kafka (Amazon MSK)	Fully managed service that runs Apache Kafka and Kafka Connect clusters to process streaming data without requiring manual cluster management.
+Amazon Managed Service for Prometheus	Prometheus-compatible monitoring and alerting service designed to collect operational metrics from container workloads on AWS and on-premises.
+Amazon Managed Grafana	Managed data visualization service that analyzes, monitors, and alerts on metrics, logs, and traces across AWS services (CloudWatch, X-Ray, Timestream, Prometheus, etc.).
+Amazon OpenSearch Service	Log analysis and real-time application monitoring engine supporting SQL query syntax over CSV and JSON data in data lakes and applications.
+Amazon Pinpoint	Outbound and inbound multichannel marketing communication service supporting email, SMS, push notifications, voice messages, and transactional alerts (e.g., OTPs).
+Amazon Polly	Text-to-speech service that converts written text into lifelike spoken audio in multiple languages.
+AWS Personal Health Dashboard	Provides personalized alerts and notifications regarding service outages or performance impacts affecting your specific AWS infrastructure.
+AWS Proton	Infrastructure-as-code management service for platform teams; supports AWS-managed provisioning via CloudFormation and self-managed provisioning via Terraform.
+Amazon QuickSight	Serverless Business Intelligence (BI) service powered by ML for creating interactive dashboards connected to AWS sources (Athena, Redshift, S3) and external databases.
+Amazon Rekognition Image	Computer vision capability that analyzes, verifies, and organizes images by detecting objects, scenes, faces, and inappropriate content.
+Amazon Rekognition Video	Video analysis tool that extracts motion-based context, objects, celebrities, and inappropriate content from live streams or S3 stored video.
+AWS Security Hub	Centralized security tool that aggregates, prioritizes, and correlates findings from GuardDuty, Inspector, Macie, and Config, executing continuous security checks against benchmarks.
+Amazon SageMaker	Fully managed platform to build, train, tune, and deploy machine learning models at scale.
+Amazon SageMaker Autopilot	Automated ML (AutoML) feature that inspects raw data, selects features, tests multiple algorithm models, and ranks them by performance.
+Amazon SageMaker Pipelines	CI/CD service specifically designed to build, automate, and manage end-to-end machine learning workflows.
+Amazon Textract	ML service that automatically extracts printed text, handwriting, tables, and data from scanned physical documents.
+Amazon Transcribe	Automatic speech-recognition service that converts spoken audio into formatted text.
+Amazon Translate	Neural machine translation service designed for fast, high-quality multi-language translation.
+AWS X-Ray	Distributed tracing service that helps developers analyze, debug, and troubleshoot performance issues and microservice communication maps.
